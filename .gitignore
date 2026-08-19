@@ -1,0 +1,22 @@
+# Local device notes and credentials
+Goal.txt
+github.txt
+adb-settings-backup-*.txt
+*.jpg
+
+# Downloaded Android SDKs and archives
+android-sdk/
+android-sdk-tools/
+*.zip
+
+# Build output and private signing material
+mouse-focus-bridge/build/
+mouse-focus-bridge/debug.keystore
+mouse-focus-bridge/output/*.idsig
+
+# Editor / OS files
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store

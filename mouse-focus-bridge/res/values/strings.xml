@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mouse Focus Bridge</string>
+    <string name="service_name">Mouse Focus Bridge Service</string>
+    <string name="service_description">Maps a Bluetooth mouse to focus navigation only in MonoMax and YouTube TV.</string>
+</resources>
